@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>STREAMLINE</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header id="navbar" class="navbar">
+  <div class="navbar-left">
+    <div class="logo">STREAMLINE</div>
+    <nav class="nav-links">
+      <a href="#" class="active">Home</a>
+      <a href="#" data-genre="tv">Series</a>
+      <a href="#" data-genre="movie">Films</a>
+      <a href="#" id="mylist-nav">My List</a>
+    </nav>
+  </div>
+  <div class="navbar-right">
+    <div class="search-wrap">
+      <button id="search-icon" aria-label="Search">
+        <svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 1 0-.7.7l.27.28v.79l5 5L20.49 19l-5-5zm-6 0A4.5 4.5 0 1 1 14 9.5 4.5 4.5 0 0 1 9.5 14z"/></svg>
+      </button>
+      <input type="text" id="search-input" placeholder="Titles, people, genres">
+    </div>
+    <div class="avatar">O</div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="hero-backdrop" id="hero-backdrop"></div>
+  <div class="hero-fade"></div>
+  <div class="hero-content">
+    <p class="hero-eyebrow" id="hero-eyebrow">Featured Tonight</p>
+    <h1 class="hero-title" id="hero-title">Loading&hellip;</h1>
+    <p class="hero-meta" id="hero-meta"></p>
+    <p class="hero-overview" id="hero-overview"></p>
+    <div class="hero-buttons">
+      <button class="btn btn-play" id="hero-play">
+        <svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M8 5v14l11-7z"/></svg>
+        Play
+      </button>
+      <button class="btn btn-info" id="hero-info">More Info</button>
+      <button class="btn btn-add" id="hero-add" title="Add to My List">+</button>
+    </div>
+  </div>
+</section>
+
+<!-- ROWS -->
+<main id="rows-container" class="rows-container">
+  <!-- rows injected by JS -->
+</main>
+
+<!-- DETAIL MODAL -->
+<div class="modal-overlay" id="modal-overlay">
+  <div class="modal" id="modal">
+    <button class="modal-close" id="modal-close">&times;</button>
+    <div class="modal-backdrop" id="modal-backdrop">
+      <div class="modal-backdrop-fade"></div>
+      <div class="modal-title-block">
+        <h2 id="modal-title"></h2>
+        <div class="hero-buttons">
+          <button class="btn btn-play" id="modal-play">
+            <svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M8 5v14l11-7z"/></svg>
+            Play
+          </button>
+          <button class="btn btn-circle" id="modal-add" title="Add to My List">+</button>
+        </div>
+      </div>
+    </div>
+    <div class="modal-body">
+      <div class="modal-main">
+        <div class="modal-facts">
+          <span class="modal-match" id="modal-match"></span>
+          <span id="modal-year"></span>
+          <span class="modal-rating-badge" id="modal-rating"></span>
+        </div>
+        <p id="modal-overview"></p>
+      </div>
+      <div class="modal-side">
+        <p><span class="label">Genres:</span> <span id="modal-genres"></span></p>
+      </div>
+    </div>
+    <div class="modal-similar">
+      <h3>More Like This</h3>
+      <div class="modal-similar-grid" id="modal-similar-grid"></div>
+    </div>
+  </div>
+</div>
+
+<!-- FAKE PLAYER -->
+<div class="player-overlay" id="player-overlay">
+  <button class="player-close" id="player-close">&times;</button>
+  <div class="player-box">
+    <div class="player-scan"></div>
+    <p class="player-title" id="player-title"></p>
+    <p class="player-sub">Now Playing &mdash; this is a demo player, no real video stream</p>
+    <div class="player-progress"><div class="player-progress-fill" id="player-progress-fill"></div></div>
+  </div>
+</div>
+
+<footer class="site-footer">
+  <p>Built with HTML, CSS &amp; JavaScript &middot; Data via TMDB &middot; Not affiliated with Netflix</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
